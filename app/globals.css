@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-page: #faf6ee;
+  --bg-surface: #fffdf8;
+  --bg-elevated: #f3ece0;
+  --bg-subtle: #ebe2d2;
+  --bg-header: rgba(250, 246, 238, 0.94);
+  --bg-canvas: #fdfbf5;
+  --bg-column-alt: rgba(235, 226, 210, 0.34);
+  --bg-highlight-band: rgba(29, 78, 137, 0.08);
+  --bg-war-band: rgba(159, 18, 57, 0.05);
+
+  --text-primary: #1e1a16;
+  --text-secondary: #534a40;
+  --text-muted: #84786a;
+  --text-inverse: #fffdf8;
+
+  --border-hairline: #e4dbc9;
+  --border-strong: #c9bca5;
+
+  --accent-primary: #1d4e89;
+  --accent-primary-soft: rgba(29, 78, 137, 0.12);
+  --accent-book-sci: #1d4e89;
+  --accent-book-nonsci: #b45309;
+  --accent-external-sci: #6d28d9;
+
+  --rel-mentor: #1d4e89;
+  --rel-collab: #0f766e;
+  --rel-debate: #be123c;
+  --rel-friendship: #b45309;
+
+  --region-german: #1d4e89;
+  --region-europe: #0f766e;
+  --region-north-america: #9f1239;
+  --region-asia: #b45309;
+
+  --shadow-sm: 0 1px 2px rgba(30, 26, 22, 0.06);
+  --shadow-md: 0 8px 24px rgba(30, 26, 22, 0.09);
+  --shadow-drawer: -12px 0 36px rgba(30, 26, 22, 0.14);
+}
+
+[data-theme="dark"] {
+  --bg-page: #080d18;
+  --bg-surface: #0f1729;
+  --bg-elevated: #162138;
+  --bg-subtle: #1e2c48;
+  --bg-header: rgba(8, 13, 24, 0.92);
+  --bg-canvas: #0b1120;
+  --bg-column-alt: rgba(30, 44, 72, 0.28);
+  --bg-highlight-band: rgba(56, 189, 248, 0.1);
+  --bg-war-band: rgba(251, 113, 133, 0.06);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #7c8da8;
+  --text-inverse: #080d18;
+
+  --border-hairline: #1e293b;
+  --border-strong: #334155;
+
+  --accent-primary: #38bdf8;
+  --accent-primary-soft: rgba(56, 189, 248, 0.16);
+  --accent-book-sci: #38bdf8;
+  --accent-book-nonsci: #fbbf24;
+  --accent-external-sci: #c084fc;
+
+  --rel-mentor: #38bdf8;
+  --rel-collab: #2dd4bf;
+  --rel-debate: #fb7185;
+  --rel-friendship: #fbbf24;
+
+  --region-german: #38bdf8;
+  --region-europe: #2dd4bf;
+  --region-north-america: #fb7185;
+  --region-asia: #fbbf24;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-drawer: -14px 0 40px rgba(0, 0, 0, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Pretendard Variable", "Pretendard", "Noto Sans KR", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.font-serif-book {
+  font-family: "Noto Serif KR", "KoPub Batang", "Batang", Georgia, "Times New Roman", serif;
+}
+
+.font-mono-year {
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom thin scrollbars for 2D canvas */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-elevated);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+  border: 2px solid var(--bg-elevated);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
